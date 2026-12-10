@@ -35,3 +35,6 @@ yarn.lock
   - use for: BE define model database
 - kebab-case: product, about-us, contact-us ...
   - use for: path url
+
+# Terms
+- Single Page App (SPA) & Multiple Page App (MPA)
