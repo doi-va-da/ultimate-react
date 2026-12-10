@@ -1,0 +1,6 @@
+.btn{
+    padding: 15px;
+}
+.btn:hover{
+    background: gray;
+}
