@@ -1,6 +1,6 @@
 function Typography({ text }) {
   return (
-    <div className="text-default text-primary font-bold">{text}</div>
+    <div className="text-default text-primary font-bold text-size abc">{text}</div>
   )
 }
 
