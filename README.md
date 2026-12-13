@@ -41,13 +41,26 @@ yarn.lock
 
 # Git
 
+## Config
+
+### use for global
+- git config --global user.name 'xxx'
+- git config --global user.email 'xxx'
+
+### use for each project
+- git config --local user.name 'xxx'
+- git config --local user.email 'xxx'
+
+### check config
+- git config --list
+
 ## cmd
 - git clone https://github.com/doi-va-da/ultimate-react.git: clone source code from remote repository into local PC
 - git pull: allway pull lasted code  from remote repository into local PC
 - git add . : add all files changes on staged area
 - git commit -m "xxxxx": committed all files changes in local repository (.git file)
 - git push: push all files in local repository up remote repository
+- git checkout -b 'xxx' -> create a new branch
+- git checkout 'xxx' -> switch branch
 
-Person PC A
-- di lam cty VN -> code -> push code with Vincen
-- partime cty Singapore -> push code with Vincen
+
