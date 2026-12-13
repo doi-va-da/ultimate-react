@@ -63,4 +63,26 @@ yarn.lock
 - git checkout -b 'xxx' -> create a new branch
 - git checkout 'xxx' -> switch branch
 
+## Step to Step when working with new branch (task): task-login
 
+```bash
+# 1. pull latest code
+$ git pull
+
+# 2. create new branch from main branch
+$ git branch --show-current
+$ git checkout -b 'xxx'
+
+# 3. add to staged area
+$ git add .
+
+# 4. commit on local repository
+$ git commit -m "xxxx"
+
+# 5. push code on remote repository
+$ git push
+
+# 6. create PR or MR
+- Go to github
+- Choose Pull Request -> Create Pull Request
+```
