@@ -86,3 +86,11 @@ $ git push
 - Go to github
 - Choose Pull Request -> Create Pull Request
 ```
+# Gitflow workflow
+
+- master/main: Stable branch -> use for PRODUCTION
+- develop/dev: unstable branch, used for development, can be reset anytime with an announcement (connect with DB dev) [xx,xxx]
+- uat: use for QC/QA or PM/BA Used for sanity testing before release to production. (connect with DB PRODUCTION)
+- feature/n3KU1h76-8-sample-app-compose-component: Feature branch, used for developing a story (include bug)
+- hotfix/CETE-xxxx: Hotfix branch when an incident occurs or bug fix on production env
+
