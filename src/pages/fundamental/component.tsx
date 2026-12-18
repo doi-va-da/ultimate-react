@@ -1,4 +1,13 @@
-import Persons from "../../components/props";
+import Button from "../../components/button";
+import Persons from "./props";
+import SimpleModal from "../../components/simple-modal";
+
+
+function Item() {
+  return (
+    <div>item</div>
+  )
+}
 
 function Component() {
   const expression1 = 1 + 1; 
@@ -12,10 +21,9 @@ function Component() {
     </div>
   )
 
-  function gotoDetail() {}
   return (
     <>
-      <h1>Component</h1>
+      <h1 className="text-3xl">Component</h1>
 
       <button className="">Demo JSX</button>
       <br /> 
@@ -24,18 +32,31 @@ function Component() {
       Expression3: {renderExpression3} <br />
 
       <br />
-      {/* header */}
-      <Persons 
-        name="tony" // string
-        age={18} // number
-        onClick={() => gotoDetail()}
-      />
 
-      {/* profile page */}
-       <Persons 
-        name="tony" // string
-        age={18} // number
-      />
+      <h2 className="text-3xl">Modal</h2>
+
+     <SimpleModal 
+        okText="Submit" 
+        cancelText="Cancel"
+        title="Add Favourite"
+        // content={
+        //   <>
+        //     <label>Email</label>
+        //     <input type="text" className="border" />
+        //     <div>
+        //       dasdasdasdas
+        //     </div>
+        //     <div>dasdasdsdas</div>
+        //   </>
+        // }
+      >
+        <label>Email</label>
+        <input type="text" className="border" />
+        <div>
+          dasdasdasdas
+        </div>
+        <div>dasdasdsdas</div>
+      </SimpleModal>
 
       <br /> 
       
