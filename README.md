@@ -94,3 +94,7 @@ $ git push
 - feature/n3KU1h76-8-sample-app-compose-component: Feature branch, used for developing a story (include bug)
 - hotfix/CETE-xxxx: Hotfix branch when an incident occurs or bug fix on production env
 
+# Implemment
+1. Source code: FE side (react, tailwindcss)
+  - use Vite to create source code React Vite
+2. Source code: BE side (.net, mysql)
