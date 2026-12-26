@@ -56,3 +56,32 @@ function State() {
 }
 
 export default State
+
+/*
+const messageObj = {
+  author: '',
+  message: {
+    id: 1,
+    text: ''
+  }
+}
+
+// Update State
+setMessage(prevState => ({
+  ...prevState,
+  message: {
+    text: xxx
+  }
+}))
+
+{
+  author: '',
+  message: {
+    text: xxxx
+  },
+}
+
+
+//UI: use messageObj.message.text
+
+*/

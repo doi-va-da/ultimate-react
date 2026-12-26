@@ -3,6 +3,8 @@ import State from "./pages/fundamental/state";
 import Component from "./pages/fundamental/component";
 import ComposeComponent from "./sample-app/compose-component";
 import Persons from "./pages/fundamental/props";
+import Event from "./pages/fundamental/event";
+import ConditionalRendering from "./pages/fundamental/conditional-rendering";
 
 function App() {
 
@@ -34,6 +36,16 @@ function App() {
       />
 
       <State />
+
+      <br />
+      <br />
+
+      <Event />
+
+      <br />
+      <br />
+
+      <ConditionalRendering />
 
       <br /><br /><br /><br />
     </>

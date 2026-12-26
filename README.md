@@ -96,5 +96,13 @@ $ git push
 
 # Implemment
 1. Source code: FE side (react, tailwindcss)
+  - portal: user can action
+  - admin dashboard: admin, developer to management data
   - use Vite to create source code React Vite
 2. Source code: BE side (.net, mysql)
+
+# Select field
+- choose one item
+- choose multiple item
+- allow clear
+- allow search

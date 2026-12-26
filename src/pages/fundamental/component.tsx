@@ -1,13 +1,14 @@
-import Button from "../../components/button";
-import Persons from "./props";
 import SimpleModal from "../../components/simple-modal";
 
 
-function Item() {
-  return (
-    <div>item</div>
-  )
-}
+/*
+Stateless Component
+- Pure Component/Presentation Component/Stateless component
+- just only present the props.
+- don’t need a state.
+- reuse code. 
+*/
+
 
 function Component() {
   const expression1 = 1 + 1; 
