@@ -5,6 +5,7 @@ import ComposeComponent from "./sample-app/compose-component";
 import Persons from "./pages/fundamental/props";
 import Event from "./pages/fundamental/event";
 import ConditionalRendering from "./pages/fundamental/conditional-rendering";
+import GenerateBox from "./sample-app/generate-box";
 
 function App() {
 
@@ -46,6 +47,11 @@ function App() {
       <br />
 
       <ConditionalRendering />
+
+      <br />
+      <br />
+
+      <GenerateBox />
 
       <br /><br /><br /><br />
     </>

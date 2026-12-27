@@ -13,10 +13,11 @@
 
 // export default Button
 
-function Button({ text, ...restProps }) {
+function Button({ text, className, ...restProps }) {
   return (
     <button 
       {...restProps}
+      className={`button_primary ${className}`}
     >
       { text }
     </button>

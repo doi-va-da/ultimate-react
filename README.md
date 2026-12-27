@@ -106,3 +106,10 @@ $ git push
 - choose multiple item
 - allow clear
 - allow search
+
+# Taildwindcss 
+- framework has utilies class css 
+- class:
+  - .flex - { display: flex }
+  - .block - { display: block }
+  - .items-center - { align-items: center }

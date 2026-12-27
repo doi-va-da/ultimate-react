@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client'
+import './styles/button.css'
 import './styles/index.css'
 import App from './App.tsx'
 
